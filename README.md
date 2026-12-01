@@ -68,6 +68,8 @@ crew's colours.
 
 <img src="screens/dpgs-bot/licence.png" alt="Rider Licence (demo rider)" width="32%"> <img src="screens/dpgs-bot/rank.png" alt="/rank card (demo rider)" width="32%"> <img src="screens/dpgs-bot/rider.png" alt="/rider profile (demo rider)" width="32%">
 
+<img src="screens/dpgs-bot/trades.jpg" alt="Trades card" width="24%"> <img src="screens/dpgs-bot/rideouts.jpg" alt="Rideouts card" width="24%"> <img src="screens/dpgs-bot/arrivals.jpg" alt="Welcome card (names blurred)" width="24%"> <img src="screens/dpgs-bot/roles.jpg" alt="Ping roles card" width="24%">
+
 <img src="https://img.shields.io/badge/Python-21262d?style=flat-square&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/discord.py-21262d?style=flat-square&logo=discord&logoColor=white" alt="discord.py"> <img src="https://img.shields.io/badge/Pillow-21262d?style=flat-square" alt="Pillow">
 
 ---
